@@ -1,8 +1,8 @@
 ![](https://p19.f3.n0.cdn.getcloudapp.com/items/NQuvEepO/68747470733a2f2f636c2e6c792f3038335a31723358323331462f646f776e6c6f61642f496d616765253230323031372d30352d32332532306174253230322e31362e3035253230414d2e706e67.png?v=c6b67635a93a2309b8e90953c1466713)
 
-# Welcome to TUGBOAT
+# Welcome to the Built Mighty Kit
 
-> Built on top of the official Docker repositories for php and MySQL, these preconfigured containers should have everything you need to start your next php website or application. If the project requires further configuration dont sweat it, TUGBOAT can be extended to provided access to additional packages and configurations to the environment.  
+> This plugin is the all-around kit for Built Mighty client sites. From defining a new login endpoint for security, to protect wp-login from bot attacks, to adding two-factor authentication for admins, to disabling email sending on development sites, this plugin should provide you with the tools for a happy, healthy environment. If you have additional tools you'd like to see added, please either open an issue or contact one of the lead devs by tagging '@lead-dev-team' on Slack.
 
 - - - -
 
