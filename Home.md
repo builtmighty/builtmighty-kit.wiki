@@ -25,4 +25,4 @@ Or you can download the plugin and install it manually, from the WordPress backe
 
 ### [Enabling Features](https://github.com/builtmighty/builtmighty-kit/wiki/Enabling-Features)
 
-### [CLI Commands](https://github.com/bryanlittlefield/TUGBOAT/wiki/TUGBOAT:-Connect-phpmyadmin)
+### [CLI Commands](https://github.com/builtmighty/builtmighty-kit/wiki/CLI-Commands)
