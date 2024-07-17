@@ -23,6 +23,6 @@ Or you can download the plugin and install it manually, from the WordPress backe
 
 ## Helpful Articles:
 
-### [Enabling Features](https://github.com/bryanlittlefield/TUGBOAT/wiki/TUGBOAT:-Accessing-the-Web-Container-via-SSH,-VS-Code:-Docker-Extension,-or-SFTP)
+### [Enabling Features](https://github.com/builtmighty/builtmighty-kit/wiki/Enabling-Features)
 
 ### [CLI Commands](https://github.com/bryanlittlefield/TUGBOAT/wiki/TUGBOAT:-Connect-phpmyadmin)
