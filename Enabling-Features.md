@@ -1,1 +1,1 @@
-Something
+Different features of the plugin are enabled using `wp-config.php`. There are two reasons for this, 1) wp-config.php isn't tracked within GitHub, so it's not transferred between environments, and 2) some of the features require additional configuration from the developer.
