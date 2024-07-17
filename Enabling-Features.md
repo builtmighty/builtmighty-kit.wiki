@@ -9,3 +9,5 @@ _Options: local, development, staging, production_
 define( 'WP_ENVIRONMENT_TYPE', 'development' );
 ```
 This variable should be set on all sites. It greatly determines how the plugin operates and what options are available. Setting this to local, development, or staging will enable email protection features and plugin disabling. It is also a global, WordPress constant that other plugins can use.
+
+#### Development Mode (Local, Development, Staging)
