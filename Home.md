@@ -1,4 +1,6 @@
-![image](https://github.com/user-attachments/assets/07786976-d58f-4213-ba65-d1c1875d04dd)
+<p align="center">
+<img src="https://github.com/user-attachments/assets/07786976-d58f-4213-ba65-d1c1875d04dd" />
+</p>
 
 # Welcome to the Built Mighty Kit
 
