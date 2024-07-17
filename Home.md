@@ -9,8 +9,11 @@
 - - - -
 
 ##  Quick Install:
-- From the command line, use WP CLI to install like so:
-- `wp plugin install https://github.com/builtmighty/builtmighty-kit/archive/refs/heads/main.zip --force --activate`
+From the command line, use WP CLI to install like so:
+
+```
+wp plugin install https://github.com/builtmighty/builtmighty-kit/archive/refs/heads/main.zip --force --activate
+```
 
 - - - -
 
