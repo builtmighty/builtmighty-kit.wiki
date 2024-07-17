@@ -2,20 +2,15 @@
 <img src="https://github.com/user-attachments/assets/07786976-d58f-4213-ba65-d1c1875d04dd" />
 </p>
 
-# Welcome to the Built Mighty Kit
+# 🔨 Built Mighty Kit
 
 > This plugin is the all-around kit for Built Mighty client sites. From defining a new login endpoint for security, to protect wp-login from bot attacks, to adding two-factor authentication for admins, to disabling email sending on development sites, this plugin should provide you with the tools for a happy, healthy environment. If you have additional tools you'd like to see added, please either open an issue or contact one of the lead devs by tagging '@lead-dev-team' on Slack.
 
 - - - -
 
-##  Quick Start:
-- Install [Docker](https://docs.docker.com/engine/installation/)
-- Clone [**TUGBOAT**](https://github.com/bryanlittlefield/TUGBOAT) into an empty directory using : `git clone https://github.com/bryanlittlefield/TUGBOAT .`
-- Update to `.env` to configure the Environment to your liking
-- Using a terminal, navigate to the directory you cloned TUGBOAT into and run `docker compose up -d`
-- Visit `127.0.0.1` or your Remote IP/FQDN `xxx.xx.xx.xxx` | The web root is located locally in `/var/www/html` of your TUGBOAT directory by default. This will sync into your virtual environment
-- Happy Coding!:beers:
-> More advanced access and configurations below.
+##  Quick Install:
+- From the command line, use WP CLI to install like so:
+- `wp plugin install https://github.com/builtmighty/builtmighty-kit/archive/refs/heads/main.zip --force --activate`
 
 - - - -
 
