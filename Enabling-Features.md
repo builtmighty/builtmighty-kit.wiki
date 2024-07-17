@@ -1,2 +1,2 @@
 ## About
-Different features of the plugin are enabled using `wp-config.php`. There are two reasons for this, 1) wp-config.php isn't tracked within GitHub, so it's not transferred between environments, and 2) some of the features require additional configuration from the developer.
+Different features of the plugin are enabled using `wp-config.php`. There are two reasons for this, 1) wp-config.php isn't tracked within GitHub, so it's not transferred between environments, and 2) some of the features require additional configuration from the developer, and therefore, we only want the developer to be able to enable the features.
