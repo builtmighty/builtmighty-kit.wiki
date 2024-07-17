@@ -23,11 +23,6 @@ Or you can download the plugin and install it manually, from the WordPress backe
 
 ## Helpful Articles:
 
-### [Access the Web Container](https://github.com/bryanlittlefield/TUGBOAT/wiki/TUGBOAT:-Accessing-the-Web-Container-via-SSH,-VS-Code:-Docker-Extension,-or-SFTP)
-> The Web Container is where you will run things like `npm`, `composer`, `php`, `laravel-mix`, `wp-cli`, etc
+### [Enabling Features](https://github.com/bryanlittlefield/TUGBOAT/wiki/TUGBOAT:-Accessing-the-Web-Container-via-SSH,-VS-Code:-Docker-Extension,-or-SFTP)
 
-### [Connect to PhpMyAdmin](https://github.com/bryanlittlefield/TUGBOAT/wiki/TUGBOAT:-Connect-phpmyadmin)
-> You can access the DB quickly using PhpMyAdmin in TUGBOAT.
-
-### [Access to Mailhog](https://github.com/bryanlittlefield/TUGBOAT/wiki/TUGBOAT:-Access-to-Mailhog)
-> By default TUGBOAT includes a mailcatcher called Mailhog to capture emails sent by the env.
+### [CLI Commands](https://github.com/bryanlittlefield/TUGBOAT/wiki/TUGBOAT:-Connect-phpmyadmin)
