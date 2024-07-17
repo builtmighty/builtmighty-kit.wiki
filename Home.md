@@ -14,6 +14,9 @@ From the command line, use WP CLI to install like so:
 ```
 wp plugin install https://github.com/builtmighty/builtmighty-kit/archive/refs/heads/main.zip --force --activate
 ```
+Or you can download the plugin and install manually, from the WordPress backend. 
+
+[![Download ZIP](https://img.shields.io/badge/Download-ZIP-green?style=for-the-badge&logo=github)](https://github.com/builtmighty/builtmighty-kit/archive/refs/heads/main.zip)
 
 - - - -
 
